@@ -1,5 +1,46 @@
 # Changelog
 
+## v0.4.0
+
+Practice that teaches: kids read why an answer was wrong and can ask for help, a maths cheat sheet, a practice
+screen that fits the iPad either way up, farm levels and farm friends, and kid sign in links.
+
+Practice
+
+- Each question is finished before the next: right, or out of tries
+- After a wrong answer the explanation opens by itself; kids read it for a set time (20 seconds to start), then
+  tap how it went: I get it now, I still don't understand, the explanation doesn't make sense, or I think the
+  answer is wrong
+- A maths cheat sheet on the scrap paper, in maths practice only: times tables to 9 × 9 with a colour for each
+  row, two-digit times and long division worked step by step
+- The practice screen fits the iPad either way up: question beside the answer, scrap paper beside the question
+  on its side and under it upright, a smaller number pad, and stories that scroll in their own box
+
+For kids
+
+- Kids stay signed in on their iPad, no PIN, until they tap Not me
+- Kid sign in links: each kid can have their own link or QR code that signs them in on any device; a PIN is
+  optional and kids can make their own
+- The daily one is called a daily practice, test or exam, as it is
+- Farm levels and XP, unlocks by level, trophies, and energy from sleep and the daily practice or test
+- Farm friends (off by default): kids invite friends with a QR code; friends get their own farm, with no
+  learning or points
+- 3 wrong kid PINs in a row lock the kid out for an hour; parents can unlock
+
+For parents
+
+- An Actions page: questions kids asked for help with, with the explanation they saw, the story for reading
+  questions, and an AI double check when a kid thinks the answer is wrong
+- Each subject can have its own number of questions
+- Line up the subjects for a kid's next daily tests; after that they're picked by the mix
+- Points presets (such as homework or lessons) to add points in one tap
+- Rewards in the points history sit at the time they were asked for, with the approved time too
+
+Questions
+
+- Every question reviewed: 376 fixed and 7 retired
+- AI look-alike maths questions are checked, made ahead and reused, and AI requests retry when busy
+
 ## v0.3.0
 
 A farm game where kids spend what they learn, Do you know? facts, a clearer parent test page, and backup and
