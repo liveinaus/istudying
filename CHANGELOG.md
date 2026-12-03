@@ -1,5 +1,40 @@
 # Changelog
 
+## v0.5.0
+
+Festive themes, scrap paper that tidies up what kids draw, many more questions and facts, and every question
+checked again.
+
+Scrap paper
+
+- Snap (on by default, switched with 🧲): lines, circles, ovals, squares, rectangles and triangles drawn by hand
+  come out neat and line up with the squared paper; writing and other marks stay as drawn
+- A steadier finger pen, so small wobbles don't show; the Apple Pencil is unchanged
+- Beside the question it takes half the screen; upright it gets shorter while the explanation is read
+- Full screen covers the header again, so its buttons are always there, and the tools never push the side by
+  side and close buttons off
+- No double-tap zoom on the paper
+
+Themes
+
+- Christmas, Chinese New Year, Easter, Mid-Autumn Festival and Halloween: background, logo, decorations and a
+  countdown on the kid home screen
+- On by their dates, or chosen (or turned off) in Settings; tests, practice and the farm stay plain
+
+Questions and facts
+
+- 336 new questions across all subjects (Years 3 and 5), with 12 new reading passages
+- 120 new Do you know? facts, many about Tasmania
+- Every question checked twice: 584 fixed (hints that gave the answer away, unclear wording, explanations that
+  didn't match, US terms), 1 wrong answer fixed, 2 retired, and typos fixed in reading passages
+- Hints and explanations for AI look-alike questions that had none
+
+For kids
+
+- Spelling Hear it works on iPad
+- No tap flash, long-press menus, image dragging or phone links from numbers in questions
+- One unfinished Fix my mistakes per subject
+
 ## v0.4.0
 
 Practice that teaches: kids read why an answer was wrong and can ask for help, a maths cheat sheet, a practice
